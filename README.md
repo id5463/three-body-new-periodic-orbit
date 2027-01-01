@@ -61,5 +61,7 @@ See `dedup/dedup_check.py` for the comparison script.
 ## Status
 
 * Numerical orbit and deduplication: done (this commit).
-* Lean 4 formal existence proof (computer-assisted, interval arithmetic): work in progress.
-  Not included yet.
+* Lean 4 formal existence proof (computer-assisted, interval arithmetic): started under `lean/`.
+  `lean/ThreeBodyOrbit/Defs.lean` defines Newton's equations for masses (1, 1, 11/10) and the
+  predicate `IsPeriodicSolution`; a GitHub Actions workflow (`lean.yml`) builds it with Mathlib.
+  The existence theorem for the orbit itself is not proved yet.

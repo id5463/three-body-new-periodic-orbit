@@ -56,7 +56,7 @@ Checked against the public catalogues available in December 2026 / January 2027:
   mass (1,1,1.1) absent.
 * Šuvakov equal-mass planar catalogue (1,578,139 orbits): all masses equal, not applicable.
 
-See `dedup/` for the comparison scripts.
+See `dedup/dedup_check.py` for the comparison script.
 
 ## Status
 

@@ -15,7 +15,7 @@ namespace ThreeBody
 open Complex
 
 /-- The masses of the three bodies: m₀ = 1, m₁ = 1, m₂ = 11/10. -/
-def mass : Fin 3 → ℝ := ![1, 1, 11 / 10]
+noncomputable def mass : Fin 3 → ℝ := ![1, 1, (11 : ℝ) / 10]
 
 /-- Newtonian acceleration of body `i` in the planar three-body problem, G = 1. -/
 noncomputable def accel (q : Fin 3 → ℂ) (i : Fin 3) : ℂ :=
